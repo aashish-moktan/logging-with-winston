@@ -1,0 +1,34 @@
+{
+  "name": "logging-with-winston",
+  "version": "1.0.0",
+  "description": "simple express application implementing winston logger",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node-dev src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aashish-moktan/logging-with-winston.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aashish-moktan/logging-with-winston/issues"
+  },
+  "homepage": "https://github.com/aashish-moktan/logging-with-winston#readme",
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.2.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@sentry/node": "^10.2.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongodb": "^6.18.0",
+    "winston": "^3.17.0",
+    "winston-mongodb": "^7.0.0"
+  }
+}
